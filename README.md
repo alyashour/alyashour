@@ -24,39 +24,39 @@ Check out my website here: [alyashour.com](https://www.alyashour.com)
 
 ```text
 💬 Programming Languages: 
-Other                    7 hrs 9 mins        █████████████████░░░░░░░░   68.60 % 
-Python                   1 hr 49 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.48 % 
-Markdown                 51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Other                    7 hrs 9 mins        █████████████████░░░░░░░░   68.62 % 
+Python                   1 hr 49 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
+Markdown                 51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
 C++                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
 Git                      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 
 🔥 Editors: 
-iTerm2                   4 hrs 3 mins        ██████████░░░░░░░░░░░░░░░   38.98 % 
-Codex Vscode             3 hrs 29 mins       ████████░░░░░░░░░░░░░░░░░   33.45 % 
-VS Code                  1 hr 54 mins        █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
+iTerm2                   4 hrs 24 mins       ███████████░░░░░░░░░░░░░░   42.30 % 
+Codex Vscode             3 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   30.14 % 
+VS Code                  1 hr 54 mins        █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
 Neovim                   57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
 Antigravity CLI          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-ch-2                     3 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   32.03 % 
-hi-x20                   1 hr 28 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
-Assignment2              1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+ch-2                     3 hrs 41 mins       █████████░░░░░░░░░░░░░░░░   35.35 % 
+Assignment2              1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.69 % 
+hi-x20                   1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
 hi-chat-let-s-work-on    57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
-Project                  50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
+Project                  50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 26 mins (42.51%)
+⏱ AI Coding Time: 4 hrs 5 mins (39.2%)
 
 ✍️ 700 lines written by AI, 297 lines written by hand (70.21% AI-written)
 
-🔤 1,065,156 Input Tokens, 117,430 Output Tokens
+🔤 957,719 Input Tokens, 113,605 Output Tokens
 
-💵 $14.24 Estimated AI Cost This Week
+💵 $13.47 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 69 AI Prompts
+🧠 16 AI Sessions, 63 AI Prompts
 
 GPT                      700 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -69,7 +69,7 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 ```
 
 
- Last Updated on 30/10/2026 22:32:22 UTC
+ Last Updated on 31/10/2026 21:46:18 UTC
 <!--END_SECTION:waka-->
 
 <h2>Some of what I've been working on...</h2>
