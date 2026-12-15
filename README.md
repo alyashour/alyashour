@@ -79,12 +79,5 @@ This is my **[waves demo](https://github.com/alyashour/Gerstner-waves)** (made w
   <img src="./assets/demo_marching_cubes.gif" alt="Cubes Demo" width="378"/>
 </p>
 
-And this is Autopilot1:  
-<div style="overflow: scroll">
- <img width="auto" height="250" alt="Data Flow Diagram" src="https://github.com/user-attachments/assets/9d1463e0-1fe8-49df-aaba-99a18adca1c4" />
- <img width="auto" height="350" alt="AP1 System Diagram" src="https://github.com/user-attachments/assets/3467da2b-af8b-4fab-a5d1-252c84765162" /> 
-</div>
-
-
 
 
