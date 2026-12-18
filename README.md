@@ -18,58 +18,58 @@ Check out my website here: [alyashour.com](https://www.alyashour.com)
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-92%20hrs%2037%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-101%20hrs%2011%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    13 hrs 23 mins      █████████████░░░░░░░░░░░░   53.69 % 
-JSON                     3 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
-Markdown                 3 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
-Python                   2 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
-YAML                     1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
+Other                    15 hrs 56 mins      ██████████████░░░░░░░░░░░   55.04 % 
+Markdown                 4 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
+JSON                     3 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+Python                   2 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
+YAML                     1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
 
 🔥 Editors: 
-Antigravity CLI          10 hrs 45 mins      ███████████░░░░░░░░░░░░░░   43.10 % 
-iTerm2                   10 hrs 41 mins      ███████████░░░░░░░░░░░░░░   42.85 % 
-Antigravity Desktop      1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
-VS Code                  1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
-Codex Vscode             43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
+Antigravity CLI          11 hrs 11 mins      ██████████░░░░░░░░░░░░░░░   38.61 % 
+iTerm2                   11 hrs 9 mins       ██████████░░░░░░░░░░░░░░░   38.53 % 
+Antigravity Desktop      2 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
+VS Code                  2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
+Codex Vscode             1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
 
 🐱‍💻 Projects: 
-WRAD                     19 hrs              ███████████████████░░░░░░   75.98 % 
-can-you-take-control-of-m4 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
-Unknown Project          46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
-hi-c                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
-hi-x20                   14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
+WRAD                     20 hrs 14 mins      █████████████████░░░░░░░░   69.89 % 
+can-you-take-control-of-m4 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
+hi-chat-can-you-take-a   1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
+Unknown Project          1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+tak                      40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 53 mins (91.79%)
+⏱ AI Coding Time: 26 hrs 35 mins (91.76%)
 
-✍️ 0 lines written by AI, 44 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 214 lines written by hand (0.0% AI-written)
 
-🔤 1,632,752 Input Tokens, 152,134 Output Tokens
+🔤 2,005,283 Input Tokens, 275,260 Output Tokens
 
-💵 $20.81 Estimated AI Cost This Week
+💵 $37.62 Estimated AI Cost This Week
 
-🧠 41 AI Sessions, 428 AI Prompts
+🧠 51 AI Sessions, 489 AI Prompts
 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 305 characters per prompt
+📝 Concise Prompter — average 300 characters per prompt
 🔁 Iterative Prompter — average 10 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 17/12/2026 22:21:05 UTC
+ Last Updated on 18/12/2026 22:16:06 UTC
 <!--END_SECTION:waka-->
 
 <h2>Some of what I've been working on...</h2>
