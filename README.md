@@ -18,45 +18,45 @@ Check out my website here: [alyashour.com](https://www.alyashour.com)
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-111%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-112%20hrs%2025%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    11 hrs 20 mins      █████████████░░░░░░░░░░░░   52.35 % 
-JSON                     3 hrs 54 mins       █████░░░░░░░░░░░░░░░░░░░░   18.04 % 
-Markdown                 2 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
-Python                   1 hr 36 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
-YAML                     1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
+Other                    11 hrs 21 mins      ████████████████████░░░░░   80.12 % 
+Markdown                 2 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
+Bash                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+ghostty                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-Antigravity CLI          9 hrs 39 mins       ███████████░░░░░░░░░░░░░░   44.59 % 
-iTerm2                   7 hrs 36 mins       █████████░░░░░░░░░░░░░░░░   35.08 % 
-VS Code                  2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.85 % 
-Codex Vscode             1 hr 59 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
-Antigravity Desktop      15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+iTerm2                   5 hrs 18 mins       ██████████░░░░░░░░░░░░░░░   38.05 % 
+Antigravity CLI          4 hrs 51 mins       █████████░░░░░░░░░░░░░░░░   34.81 % 
+VS Code                  1 hr 59 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
+Codex Vscode             1 hr 40 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
+Antigravity Desktop      6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
 🐱‍💻 Projects: 
-WRAD                     11 hrs 7 mins       █████████████░░░░░░░░░░░░   51.34 % 
-ap1                      4 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   22.61 % 
-hi-chat-can-you-take-a   1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
-Unknown Project          1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
-hi                       55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+ap1                      4 hrs 53 mins       █████████░░░░░░░░░░░░░░░░   35.09 % 
+WRAD                     3 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   22.56 % 
+hi-chat-i-m-doing-the    1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
+hi-chat-can-you-take-a   1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
+Unknown Project          1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 47 mins (91.32%)
+⏱ AI Coding Time: 11 hrs 52 mins (85.05%)
 
 ✍️ 0 lines written by AI, 220 lines written by hand (0.0% AI-written)
 
-🔤 1,820,062 Input Tokens, 278,908 Output Tokens
+🔤 1,534,801 Input Tokens, 260,522 Output Tokens
 
-💵 $38.50 Estimated AI Cost This Week
+💵 $36.53 Estimated AI Cost This Week
 
-🧠 35 AI Sessions, 369 AI Prompts
+🧠 29 AI Sessions, 227 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -65,13 +65,13 @@ Sonnet                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 257 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+📝 Concise Prompter — average 250 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 23/12/2026 23:21:41 UTC
+ Last Updated on 24/12/2026 23:09:20 UTC
 <!--END_SECTION:waka-->
 
 <h2>Some of what I've been working on...</h2>
