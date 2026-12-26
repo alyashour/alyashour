@@ -24,54 +24,54 @@ Check out my website here: [alyashour.com](https://www.alyashour.com)
 
 ```text
 💬 Programming Languages: 
-Other                    8 hrs 12 mins       ███████████████████░░░░░░   77.47 % 
-Markdown                 1 hr 45 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-Bash                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
-ghostty                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Other                    3 hrs 31 mins       ███████████████░░░░░░░░░░   60.32 % 
+Markdown                 1 hr 42 mins        ███████░░░░░░░░░░░░░░░░░░   29.07 % 
+Bash                     37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+ghostty                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-iTerm2                   4 hrs 34 mins       ███████████░░░░░░░░░░░░░░   44.16 % 
-Antigravity CLI          4 hrs 19 mins       ██████████░░░░░░░░░░░░░░░   41.73 % 
-VS Code                  51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 % 
-Codex Vscode             35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
-Neovim                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+iTerm2                   2 hrs 28 mins       ███████████░░░░░░░░░░░░░░   42.27 % 
+Antigravity CLI          2 hrs               █████████░░░░░░░░░░░░░░░░   34.39 % 
+VS Code                  47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
+Codex Vscode             34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
+Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 🐱‍💻 Projects: 
-ap1                      4 hrs 53 mins       ████████████░░░░░░░░░░░░░   47.22 % 
-WRAD                     1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   18.25 % 
-hi-chat-i-m-doing-the    1 hr 16 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
-hi                       55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Unknown Project          38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+ap1                      2 hrs 2 mins        █████████░░░░░░░░░░░░░░░░   35.01 % 
+hi-chat-i-m-doing-the    1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   21.94 % 
+hi                       54 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
+delphi                   36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
+Unknown Project          35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 40 mins (83.54%)
+⏱ AI Coding Time: 4 hrs 51 mins (83.16%)
 
 ✍️ 0 lines written by AI, 50 lines written by hand (0.0% AI-written)
 
-🔤 859,431 Input Tokens, 104,097 Output Tokens
+🔤 750,137 Input Tokens, 86,137 Output Tokens
 
-💵 $28.03 Estimated AI Cost This Week
+💵 $3.63 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 163 AI Prompts
+🧠 21 AI Sessions, 102 AI Prompts
 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 275 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 274 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 23:06:57 UTC
+ Last Updated on 26/12/2026 22:13:54 UTC
 <!--END_SECTION:waka-->
 
 <h2>Some of what I've been working on...</h2>
