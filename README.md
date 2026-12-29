@@ -18,58 +18,58 @@ Check out my website here: [alyashour.com](https://www.alyashour.com)
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-113%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-118%20hrs%2021%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    3 hrs 42 mins       ████████████████░░░░░░░░░   64.82 % 
-Markdown                 1 hr 23 mins        ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
-Bash                     37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
-ghostty                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Other                    5 hrs 17 mins       ████████████████░░░░░░░░░   65.13 % 
+Markdown                 2 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   33.42 % 
+YAML                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 Editors: 
-iTerm2                   2 hrs 40 mins       ████████████░░░░░░░░░░░░░   46.74 % 
-Antigravity CLI          1 hr 46 mins        ████████░░░░░░░░░░░░░░░░░   30.93 % 
-VS Code                  41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
-Codex Vscode             34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
-Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+iTerm2                   4 hrs 49 mins       ███████████████░░░░░░░░░░   59.38 % 
+Antigravity CLI          2 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   31.08 % 
+Codex Vscode             27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+VS Code                  18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🐱‍💻 Projects: 
-ap1                      2 hrs 1 min         █████████░░░░░░░░░░░░░░░░   35.38 % 
-hi-chat-i-m-doing-the    1 hr 35 mins        ███████░░░░░░░░░░░░░░░░░░   27.86 % 
-hi                       49 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
-Unknown Project          35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
-WRAD                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
+qwen-jepa-distill        4 hrs 59 mins       ███████████████░░░░░░░░░░   61.43 % 
+hi-chat-i-m-doing-the    2 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   33.95 % 
+WRAD                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
+alya                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 29 mins (78.49%)
+⏱ AI Coding Time: 6 hrs 25 mins (79.01%)
 
-✍️ 0 lines written by AI, 50 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 2 lines written by hand (0.0% AI-written)
 
-🔤 635,016 Input Tokens, 73,123 Output Tokens
+🔤 461,393 Input Tokens, 61,126 Output Tokens
 
-💵 $2.91 Estimated AI Cost This Week
+💵 $3.32 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 96 AI Prompts
+🧠 11 AI Sessions, 136 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 277 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 188 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 02:01:22 UTC
+ Last Updated on 29/12/2026 23:50:15 UTC
 <!--END_SECTION:waka-->
 
 <h2>Some of what I've been working on...</h2>
