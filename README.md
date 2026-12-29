@@ -24,54 +24,52 @@ Check out my website here: [alyashour.com](https://www.alyashour.com)
 
 ```text
 💬 Programming Languages: 
-Other                    3 hrs 48 mins       ████████████████░░░░░░░░░   62.13 % 
-Markdown                 1 hr 42 mins        ███████░░░░░░░░░░░░░░░░░░   27.75 % 
-Bash                     37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+Other                    3 hrs 42 mins       ████████████████░░░░░░░░░   64.82 % 
+Markdown                 1 hr 23 mins        ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
+Bash                     37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
 ghostty                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-iTerm2                   2 hrs 45 mins       ███████████░░░░░░░░░░░░░░   44.89 % 
-Antigravity CLI          2 hrs               ████████░░░░░░░░░░░░░░░░░   32.82 % 
-VS Code                  47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.78 % 
-Codex Vscode             34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 % 
-Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+iTerm2                   2 hrs 40 mins       ████████████░░░░░░░░░░░░░   46.74 % 
+Antigravity CLI          1 hr 46 mins        ████████░░░░░░░░░░░░░░░░░   30.93 % 
+VS Code                  41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
+Codex Vscode             34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
+Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 🐱‍💻 Projects: 
-ap1                      2 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   33.41 % 
-hi-chat-i-m-doing-the    1 hr 33 mins        ██████░░░░░░░░░░░░░░░░░░░   25.49 % 
-hi                       54 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
-delphi                   36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
-Unknown Project          35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
+ap1                      2 hrs 1 min         █████████░░░░░░░░░░░░░░░░   35.38 % 
+hi-chat-i-m-doing-the    1 hr 35 mins        ███████░░░░░░░░░░░░░░░░░░   27.86 % 
+hi                       49 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
+Unknown Project          35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+WRAD                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 51 mins (79.37%)
+⏱ AI Coding Time: 4 hrs 29 mins (78.49%)
 
 ✍️ 0 lines written by AI, 50 lines written by hand (0.0% AI-written)
 
-🔤 750,137 Input Tokens, 86,137 Output Tokens
+🔤 635,016 Input Tokens, 73,123 Output Tokens
 
-💵 $3.63 Estimated AI Cost This Week
+💵 $2.91 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 102 AI Prompts
+🧠 18 AI Sessions, 96 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 274 characters per prompt
+📝 Concise Prompter — average 277 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 27/12/2026 22:32:57 UTC
+ Last Updated on 29/12/2026 02:01:22 UTC
 <!--END_SECTION:waka-->
 
 <h2>Some of what I've been working on...</h2>
