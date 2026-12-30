@@ -18,58 +18,58 @@ Check out my website here: [alyashour.com](https://www.alyashour.com)
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-118%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-121%20hrs%205%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    5 hrs 17 mins       ████████████████░░░░░░░░░   65.13 % 
-Markdown                 2 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   33.42 % 
-YAML                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
-Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Other                    7 hrs 32 mins       ██████████████████░░░░░░░   72.66 % 
+Markdown                 2 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   26.20 % 
+YAML                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-iTerm2                   4 hrs 49 mins       ███████████████░░░░░░░░░░   59.38 % 
-Antigravity CLI          2 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   31.08 % 
-Codex Vscode             27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-VS Code                  18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
-Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+iTerm2                   5 hrs 55 mins       ██████████████░░░░░░░░░░░   57.02 % 
+Antigravity CLI          4 hrs 8 mins        ██████████░░░░░░░░░░░░░░░   39.88 % 
+VS Code                  18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
+Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-qwen-jepa-distill        4 hrs 59 mins       ███████████████░░░░░░░░░░   61.43 % 
-hi-chat-i-m-doing-the    2 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   33.95 % 
-WRAD                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
-alya                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+qwen-jepa-distill        7 hrs 44 mins       ███████████████████░░░░░░   74.59 % 
+hi-chat-i-m-doing-the    2 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   21.95 % 
+WRAD                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
+alya                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 25 mins (79.01%)
+⏱ AI Coding Time: 8 hrs 40 mins (83.71%)
 
 ✍️ 0 lines written by AI, 2 lines written by hand (0.0% AI-written)
 
-🔤 461,393 Input Tokens, 61,126 Output Tokens
+🔤 387,974 Input Tokens, 51,890 Output Tokens
 
-💵 $3.32 Estimated AI Cost This Week
+💵 $3.07 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 136 AI Prompts
+🧠 10 AI Sessions, 166 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 188 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
+📝 Concise Prompter — average 143 characters per prompt
+🔁 Iterative Prompter — average 17 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 23:50:15 UTC
+ Last Updated on 30/12/2026 23:54:45 UTC
 <!--END_SECTION:waka-->
 
 <h2>Some of what I've been working on...</h2>
